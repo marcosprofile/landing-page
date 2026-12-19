@@ -1,11 +1,11 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
-  selector: 'app-button',
-  standalone: true,
-  imports: [],
-  templateUrl: './button.component.html',
-  styleUrl: './button.component.css'
+    selector: 'app-button',
+    imports: [],
+    templateUrl: './button.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './button.component.css'
 })
 export class ButtonComponent {
   @Input() nome: string = ''

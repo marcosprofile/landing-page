@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 // Components
 import { HeaderComponent } from '../../components/header/header.component';
@@ -13,20 +13,20 @@ import { SixthComponent } from '../../section/sixth/sixth.component';
 import { SeventhComponent } from '../../section/seventh/seventh.component';
 
 @Component({
-  selector: 'app-home',
-  standalone: true,
-  imports: [
-    HeaderComponent,
-    FirstComponent,
-    SecondyComponent,
-    ThirdComponent,
-    FourthComponent,
-    FifthComponent,
-    SixthComponent,
-    SeventhComponent
-  ],
-  templateUrl: './home.component.html',
-  styleUrl: './home.component.css'
+    selector: 'app-home',
+    imports: [
+        HeaderComponent,
+        FirstComponent,
+        SecondyComponent,
+        ThirdComponent,
+        FourthComponent,
+        FifthComponent,
+        SixthComponent,
+        SeventhComponent
+    ],
+    templateUrl: './home.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './home.component.css'
 })
 export class HomeComponent {
 

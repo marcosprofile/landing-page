@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 // Components
 import { ContainerComponent } from '../../components/container/container.component';
@@ -8,16 +8,16 @@ import { TextoDestaqueComponent } from '../../components/texto-destaque/texto-de
 
 
 @Component({
-  selector: 'app-secondy',
-  standalone: true,
-  imports: [
-  ContainerComponent,
-    GridCardsComponent,
-    CardComponent,
-    TextoDestaqueComponent
-  ],
-  templateUrl: './secondy.component.html',
-  styleUrl: './secondy.component.css'
+    selector: 'app-secondy',
+    imports: [
+        ContainerComponent,
+        GridCardsComponent,
+        CardComponent,
+        TextoDestaqueComponent
+    ],
+    templateUrl: './secondy.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './secondy.component.css'
 })
 export class SecondyComponent {
 

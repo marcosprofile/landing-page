@@ -1,18 +1,18 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { ButtonComponent } from '../button/button.component';
 import { SliderComponent } from '../slider/slider.component';
 import { LinkComponent } from '../link/link.component';
 
 @Component({
-  selector: 'app-header',
-  standalone: true,
-  imports: [
-    ButtonComponent,
-    SliderComponent,
-    LinkComponent
-  ],
-  templateUrl: './header.component.html',
-  styleUrl: './header.component.css'
+    selector: 'app-header',
+    imports: [
+        ButtonComponent,
+        SliderComponent,
+        LinkComponent
+    ],
+    templateUrl: './header.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './header.component.css'
 })
 export class HeaderComponent {
 

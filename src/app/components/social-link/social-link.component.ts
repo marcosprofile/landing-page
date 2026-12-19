@@ -1,11 +1,11 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
-  selector: 'app-social-link',
-  standalone: true,
-  imports: [],
-  templateUrl: './social-link.component.html',
-  styleUrl: './social-link.component.css'
+    selector: 'app-social-link',
+    imports: [],
+    templateUrl: './social-link.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './social-link.component.css'
 })
 export class SocialLinkComponent {
   @Input() link: string = ''

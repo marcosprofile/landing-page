@@ -1,11 +1,11 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
-  selector: 'app-grid-cards',
-  standalone: true,
-  imports: [],
-  templateUrl: './grid-cards.component.html',
-  styleUrl: './grid-cards.component.css'
+    selector: 'app-grid-cards',
+    imports: [],
+    templateUrl: './grid-cards.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './grid-cards.component.css'
 })
 export class GridCardsComponent {
   @Input() grid: string = ''
